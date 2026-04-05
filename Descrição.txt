@@ -1,0 +1,6 @@
+Desafio:
+
+O desafio é usar um contador de 0 a 9 para controlar dois LEDs. 
+Se o número for par, um LED pisca uma vez rápido. 
+Se for ímpar, o outro LED pisca duas vezes devagar. 
+A cada ciclo, o contador aumenta e, ao chegar em 10, volta para 0, repetindo o processo continuamente.
